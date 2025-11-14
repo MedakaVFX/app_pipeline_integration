@@ -1,0 +1,2 @@
+# app_pipeline_integration
+アプリケーションのパイプラインセットアップ基本
